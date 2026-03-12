@@ -2,7 +2,7 @@ import * as React from "react";
 import AccordionList from "./AccordionList";
 import PageSection from "./PageSection";
 import RichTextContent from "./RichTextContent";
-import type { FaqItem } from "../types/yext";
+import type { FaqItem, RichTextV2 } from "../types/yext";
 
 export interface FaqsProps {
   c_faqTitle?: string;
@@ -11,23 +11,35 @@ export interface FaqsProps {
 
 const FaqsList: React.FC<FaqsProps> = ({ c_faqTitle, faqs }) => {
   if (!faqs || faqs.length === 0) {
-    return <div className="text-center text-slate-700">No FAQs available</div>;
+    return null;
   }
 
-  const items = faqs.map((faq, index) => ({
-    id: `${faq.name}-${index}`,
-    label: (
-      <>
-        {faq.name}
-      </>
-    ),
-    content: (
-      <>
-        <RichTextContent content={faq.c_descriptionList} className="pt-2" />
-        {faq.c_faqContent && <p className="mt-2">{faq.c_faqContent}</p>}
-      </>
-    ),
-  }));
+  const items = faqs
+    .map((faq, index) => {
+      const label = faq.question || faq.name;
+      const richAnswer = faq.answerV2 || faq.c_descriptionList;
+      const plainAnswer = faq.c_faqContent || faq.answer;
+
+      if (!label || (!richAnswer && !plainAnswer)) {
+        return null;
+      }
+
+      return {
+        id: `${label}-${index}`,
+        label,
+        content: (
+          <>
+            <RichTextContent content={richAnswer as RichTextV2 | undefined} className="pt-2" />
+            {plainAnswer && <p className="mt-2">{plainAnswer}</p>}
+          </>
+        ),
+      };
+    })
+    .filter((item): item is { id: string; label: React.ReactNode; content: React.ReactNode } => Boolean(item));
+
+  if (items.length === 0) {
+    return null;
+  }
 
   return (
     <PageSection

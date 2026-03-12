@@ -115,13 +115,6 @@
         "isClosed": true
       }
     },
-    "holidayHours": [
-      {
-        "date": "2026-12-24",
-        "isClosed": true,
-        "name": "Joululaupaev"
-      }
-    ],
     "c_backgroundColor": "FLORAL_WHITE",
     "c_sectionTitle4": "Külastus ja päringud",
     "c_sectionDescription4": "Võta meiega ühendust, küsi hinnapakkumist või lepi kokku materjalide näidiste vaatamine Tallinnas.",
@@ -150,164 +143,9 @@
       }
     },
     "c_featuredServiceItems": [
-      {
-        "name": "Hööveldatud laudis",
-        "description": "Eritellimusel hööveldatud kuuse- ja männilaudis sise- ja välitingimustesse.",
-        "price": {
-          "value": 89.5,
-          "currency": "EUR",
-          "currencyCode": "EUR"
-        },
-        "photoGallery": [
-          {
-            "description": "Laudise profiil",
-            "details": "Sample profile",
-            "image": {
-              "alternateText": "Laudise profiil",
-              "height": 900,
-              "url": "https://a.mktgcdn.com/p/VclTppzhe8YEnBUPvdtyV5IwSBkBjGor_hXw4CqXznA/1600x900.jpg",
-              "width": 1600
-            }
-          },
-          {
-            "description": "Viimistletud laudis",
-            "details": "Finished cladding boards",
-            "image": {
-              "alternateText": "Viimistletud laudis",
-              "height": 878,
-              "url": "https://a.mktgcdn.com/p/ldN8e6Xb-snsRXqH_z1S_6ru4sbu16N2s9V6uod6wV0/1560x878.jpg",
-              "width": 1560
-            }
-          }
-        ],
-        "c_serviceDetailedDescription": {
-          "json": {
-            "root": {
-              "type": "root",
-              "children": [
-                {
-                  "type": "paragraph",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Sobib fassaadidele, saunadesse ja sisekujunduslahendustesse."
-                    }
-                  ]
-                },
-                {
-                  "tag": "ul",
-                  "children": [
-                    {
-                      "tag": "li",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Mõõdud vastavalt projektile"
-                        }
-                      ]
-                    },
-                    {
-                      "tag": "li",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Saadaval õlitatud ja värvitud viimistlusega"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        "c_mainServicePhoto": {
-          "description": "Main product photo",
-          "details": "Hero service image",
-          "image": {
-            "alternateText": "Hööveldatud laudis",
-            "height": 901,
-            "url": "https://a.mktgcdn.com/p/u0yxxY6XdtLH4bu1u0AJNm7cj5VstDJ3l9GmCwWJgSo/1600x901.jpg",
-            "width": 1600
-          }
-        },
-        "c_documentUpload": {
-          "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
-          "sourceUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
-        }
-      },
-      {
-        "name": "Liimpuit detailid",
-        "description": "Täpse tolerantsiga liimpuit komponendid treppidele, karkassidele ja eritellimusmööblile.",
-        "price": {
-          "value": 145,
-          "currency": "EUR",
-          "currencyCode": "EUR"
-        },
-        "photoGallery": [
-          {
-            "description": "Liimpuit detail",
-            "details": "Layered timber component",
-            "image": {
-              "alternateText": "Liimpuit detail",
-              "height": 900,
-              "url": "https://a.mktgcdn.com/p/8CoFil65sDsYg-BkGHwAQctfnU59_lVtOs2y6vWnhvs/1600x900.jpg",
-              "width": 1600
-            }
-          }
-        ],
-        "c_serviceDetailedDescription": {
-          "json": {
-            "root": {
-              "type": "root",
-              "children": [
-                {
-                  "type": "paragraph",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Toodame väikese ja keskmise seeria detaile CNC-järeltöötlusega."
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        "c_mainServicePhoto": {
-          "description": "Main product photo",
-          "details": "Glued timber detail",
-          "image": {
-            "alternateText": "Liimpuit detailid",
-            "height": 900,
-            "url": "https://a.mktgcdn.com/p/ZL6YpGYoyYKTIzbVsJvVe7fIyENM_mDI1YZLp5nRDJg/1600x901.jpg",
-            "width": 1600
-          }
-        },
-        "c_documentUpload": {
-          "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
-          "sourceUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
-        }
-      }
+      "service-hooveldatud-laudis",
+      "service-liimpuit-detailid"
     ],
-    "c_simpleServicesproductsList": [
-      {
-        "name": "Projekteerimisabi",
-        "description": "Aitame valideerida materjalivalikut ja profiili enne tootmist.",
-        "c_description2": "Koostame mõõdutabelid ja anname nõu viimistluse ning paigalduse osas."
-      },
-      {
-        "name": "Väikeseeria tootmine",
-        "description": "Sobib eritellimusmööblile, interjöörielementidele ja prototüüpidele.",
-        "c_description2": "Paindlikud kogused ja lühikesed tarneaknad Tallinna piirkonnas."
-      }
-    ],
-    "c_primaryCta": {
-      "label": "Küsi pakkumist",
-      "text": "Küsi pakkumist",
-      "linkType": "URL",
-      "url": "#kontakt"
-    },
     "c_heroSlogan": "Puidulahendused, mis peavad vastu",
     "c_heroDescription": "Täpsed mõõdud, selged tähtajad ja läbimõeldud materjalivalik ühes töövoos.",
     "c_privacyPolicy": {
@@ -357,68 +195,8 @@
     },
     "c_faqTitle": "Korduma kippuvad küsimused",
     "c_faqList": [
-      {
-        "name": "Kas võtate vastu väiksemaid tellimusi?",
-        "c_faqContent": "Jah. Töötame nii väikeseeria kui ka projektipõhiste üksiktellimustega, kui tehniline lähteinfo on olemas.",
-        "c_descriptionList": {
-          "json": {
-            "root": {
-              "type": "root",
-              "children": [
-                {
-                  "tag": "ul",
-                  "children": [
-                    {
-                      "tag": "li",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Saada meile mõõdud või joonis"
-                        }
-                      ]
-                    },
-                    {
-                      "tag": "li",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Lisame hinnangu materjalile ja tarneajale"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        "c_pDFFile": {
-          "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
-          "sourceUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
-        }
-      },
-      {
-        "name": "Kas pakute transporti üle Eesti?",
-        "c_faqContent": "Jah, korraldame transpordi partnerite abil üle Eesti ja vajadusel väljastame ka pakendatud saadetised terminali.",
-        "c_descriptionList": {
-          "json": {
-            "root": {
-              "type": "root",
-              "children": [
-                {
-                  "type": "paragraph",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Tarne hind sõltub kogusest, mõõdust ja sihtkohast."
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        }
-      }
+      "faq-vaikesed-tellimused",
+      "faq-transport"
     ]
   }
 }

@@ -122,13 +122,19 @@ export function buildProductSchema(
   if (!item.name) return null;
 
   const detailedHtml =
-    typeof item.c_serviceDetailedDescription === "string"
+    typeof item.richTextDescriptionV2?.html === "string"
+      ? item.richTextDescriptionV2.html
+      : typeof item.c_serviceDetailedDescription === "string"
       ? item.c_serviceDetailedDescription
       : item.c_serviceDetailedDescription?.html;
 
   const description = item.description || (detailedHtml ? stripHtmlForSchema(detailedHtml) : undefined);
   const currency = item.price?.currency || item.price?.currencyCode || item.c_currency || "EUR";
-  const mainImage = item.c_mainServicePhoto?.url || item.c_mainServicePhoto?.image?.url;
+  const mainImage =
+    item.primaryPhoto?.url ||
+    item.primaryPhoto?.image?.url ||
+    item.c_mainServicePhoto?.url ||
+    item.c_mainServicePhoto?.image?.url;
   const galleryImages =
     (Array.isArray(item.photoGallery) ? item.photoGallery : [])
       .map((photo: YextImageField) => photo.image?.url)
@@ -193,11 +199,17 @@ export function buildProductSchema(
 export function buildFaqMainEntity(faqs?: FaqItem[]) {
   return (Array.isArray(faqs) ? faqs : [])
     .map((faq) => {
-      if (!faq.name || !faq.c_faqContent) return null;
+      const question = faq.question || faq.name;
+      const answer =
+        faq.c_faqContent ||
+        faq.answer ||
+        (typeof faq.answerV2?.html === "string" ? stripHtmlForSchema(faq.answerV2.html) : undefined);
+
+      if (!question || !answer) return null;
       return {
         "@type": "Question",
-        name: faq.name,
-        acceptedAnswer: { "@type": "Answer", text: faq.c_faqContent },
+        name: question,
+        acceptedAnswer: { "@type": "Answer", text: answer },
       };
     })
     .filter(Boolean);

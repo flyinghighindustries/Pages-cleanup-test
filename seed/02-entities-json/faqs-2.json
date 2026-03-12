@@ -1,0 +1,31 @@
+{
+  "$id": "faq-transport",
+  "$schema": "https://schema.yext.com/config/km/entity/v1",
+  "entityType": "faq",
+  "primaryLocale": "et",
+  "labels": [
+    "pages-demo"
+  ],
+  "content": {
+    "name": "Transport",
+    "question": "Kas pakute transporti üle Eesti?",
+    "answerV2": {
+      "json": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Jah, korraldame transpordi partnerite abil üle Eesti ja vajadusel väljastame ka pakendatud saadetised terminali."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

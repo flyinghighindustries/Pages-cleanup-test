@@ -1,0 +1,49 @@
+{
+  "$id": "service-liimpuit-detailid",
+  "$schema": "https://schema.yext.com/config/km/entity/v1",
+  "entityType": "ce_service",
+  "primaryLocale": "et",
+  "labels": [
+    "pages-demo"
+  ],
+  "content": {
+    "name": "Liimpuit detailid",
+    "primaryPhoto": {
+      "description": "Service image",
+      "details": "Glued timber components",
+      "image": {
+        "alternateText": "Liimpuit detailid",
+        "height": 900,
+        "url": "https://a.mktgcdn.com/p/ZL6YpGYoyYKTIzbVsJvVe7fIyENM_mDI1YZLp5nRDJg/1600x901.jpg",
+        "width": 1600
+      }
+    },
+    "richTextDescriptionV2": {
+      "json": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Täpse tolerantsiga liimpuit komponendid treppidele, karkassidele ja eritellimusmööblile."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Toodame väikese ja keskmise seeria detaile CNC-järeltöötlusega."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

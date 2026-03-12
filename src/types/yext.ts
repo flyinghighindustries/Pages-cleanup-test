@@ -91,7 +91,10 @@ export interface RichTextV2 {
 }
 
 export interface FaqItem {
-  name: string;
+  name?: string;
+  question?: string;
+  answer?: string;
+  answerV2?: RichTextV2;
   c_faqContent?: string;
   c_descriptionList?: RichTextV2;
   c_pDFFile?: YextFileField;
@@ -100,6 +103,8 @@ export interface FaqItem {
 export interface FeaturedServiceItem {
   name: string;
   description?: string;
+  primaryPhoto?: YextImageField;
+  richTextDescriptionV2?: RichTextV2;
   price?: {
     value?: number | string;
     currency?: string;
@@ -135,7 +140,6 @@ export interface LocationDocument {
   emails?: string[];
   logo?: YextImageField;
   hours?: HoursWeek;
-  holidayHours?: HolidayHour[];
   photoGallery?: YextImageField[];
   paymentOptions?: string[];
   yextDisplayCoordinate?: YextCoordinate;
@@ -148,28 +152,7 @@ export interface LocationDocument {
   c_description2?: string;
   c_aboutTitle?: string;
   c_aboutPhoto?: YextImageField;
-  c_callToActionButton?: string;
-  c_callToActionButtonLink?: YextLinkField;
-  c_aboutTitle2?: string;
-  c_aboutDescription2?: string;
-  c_callToActionButton2?: string;
-  c_callToActionButtonLink2?: YextLinkField;
-  c_aboutPhoto2?: YextImageField;
-  c_aboutTitle3?: string;
-  c_aboutDescription3?: string;
-  c_callToActionButton3?: string;
-  c_callToActionButtonLink3?: YextLinkField;
-  c_aboutPhoto3?: YextImageField;
-  c_menuPDF?: YextFileField;
-  c_aboutTitle4?: string;
-  c_aboutDescription4?: string;
-  c_callToActionButton4?: string;
-  c_callToActionButtonLink4?: YextLinkField;
-  c_aboutPhoto4?: YextImageField;
   c_featuredServiceItems?: FeaturedServiceItem[];
-  c_simpleServicesproductsList?: SimpleServiceItem[];
-  c_heroButton?: string;
-  c_primaryCta?: YextCtaField;
   c_heroSlogan?: string;
   c_heroDescription?: string;
   c_privacyPolicy?: RichTextV2;

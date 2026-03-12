@@ -20,6 +20,8 @@
 ## Content upload order
 
 - Use `seed/02-entities-json/location-main.json` for the fastest full-fidelity sandbox seed.
+- Upload referenced service entities from `seed/02-entities-json/services.json` and `seed/02-entities-json/services-2.json`.
+- Upload referenced FAQs from `seed/02-entities-json/faqs.json` and `seed/02-entities-json/faqs-2.json`.
 - Use `seed/03-entity-upload-csv/location-upload.csv` only for the flat scalar subset.
 - Upload JSON/API-only fields after the CSV if you choose a mixed workflow.
 
@@ -28,8 +30,7 @@
 - `config.yaml` is already aligned with `package.json`:
   - build command: `npm run build`
   - live preview command: `npm run studio`
-- The location template expects one `location` entity and embedded custom list fields; it does not depend on referenced FAQ or product entities.
-- The hero CTA falls back to `#kontakt` in the UI if `c_primaryCta` is missing, but the field should still be created so admins can override it intentionally.
+- The location template expects one `location` entity plus referenced `ce_service` and `faq` entities.
 - The map embed is currently stored in `c_mapIframe` as rich text and rendered from the first text node, so paste/embed content should be kept as raw iframe markup text in that field.
 
 ## After deploy

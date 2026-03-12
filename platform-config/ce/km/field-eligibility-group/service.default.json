@@ -1,0 +1,11 @@
+{
+  "$id": "ce_service.default",
+  "$schema": "https://schema.yext.com/config/km/field-eligibility-group/v1",
+  "name": "Service-default",
+  "entityType": "ce_service",
+  "fields": [
+    "primaryPhoto",
+    "richTextDescriptionV2"
+  ],
+  "required": []
+}

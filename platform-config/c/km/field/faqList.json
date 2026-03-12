@@ -3,13 +3,26 @@
   "$schema": "https://schema.yext.com/config/km/field/v1",
   "displayName": "FAQ Items",
   "group": "NONE",
-  "localization": "OVERRIDABLE",
+  "localization": "PRIMARY_ONLY",
   "type": {
     "listType": {
-      "maxLength": 20,
-      "minLength": 0,
-      "typeId": "pagesFaqItem"
+      "typeId": "entityReference",
+      "maxLength": 5000,
+      "type": {
+        "entityReferenceType": {
+          "supportedEntityTypeIds": [
+            "faq"
+          ],
+          "type": "ONE_WAY"
+        }
+      }
     }
   },
-  "typeId": "list"
+  "typeId": "list",
+  "writeScopes": [
+    "APP",
+    "CONNECTOR",
+    "USER",
+    "YEXT"
+  ]
 }

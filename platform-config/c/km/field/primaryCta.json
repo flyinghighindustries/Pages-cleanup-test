@@ -1,8 +1,0 @@
-{
-  "$id": "c_primaryCta",
-  "$schema": "https://schema.yext.com/config/km/field/v1",
-  "displayName": "Primary CTA",
-  "group": "NONE",
-  "localization": "OVERRIDABLE",
-  "typeId": "pagesCta"
-}

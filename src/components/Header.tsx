@@ -17,7 +17,6 @@ const Header = ({ data }: HeaderProps) => {
       <Navigation data={data} />
       <Banner
         c_heroImage={data.c_heroImage}
-        c_primaryCta={data.c_primaryCta}
         c_heroSlogan={data.c_heroSlogan}
         c_heroDescription={data.c_heroDescription}
       />

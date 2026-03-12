@@ -1,0 +1,63 @@
+{
+  "$id": "service-hooveldatud-laudis",
+  "$schema": "https://schema.yext.com/config/km/entity/v1",
+  "entityType": "ce_service",
+  "primaryLocale": "et",
+  "labels": [
+    "pages-demo"
+  ],
+  "content": {
+    "name": "Hööveldatud laudis",
+    "primaryPhoto": {
+      "description": "Service image",
+      "details": "Planed timber boards",
+      "image": {
+        "alternateText": "Hööveldatud laudis",
+        "height": 901,
+        "url": "https://a.mktgcdn.com/p/u0yxxY6XdtLH4bu1u0AJNm7cj5VstDJ3l9GmCwWJgSo/1600x901.jpg",
+        "width": 1600
+      }
+    },
+    "richTextDescriptionV2": {
+      "json": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Eritellimusel hööveldatud kuuse- ja männilaudis sise- ja välitingimustesse."
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "children": [
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Mõõdud vastavalt projektile"
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Saadaval õlitatud ja värvitud viimistlusega"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

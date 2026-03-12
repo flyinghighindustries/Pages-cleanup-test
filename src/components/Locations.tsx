@@ -2,14 +2,13 @@ import * as React from "react";
 import BasicForm from "./BasicForm";
 import Hours from "./Hours";
 import PageSection from "./PageSection";
-import type { HolidayHour, HoursWeek, RichTextV2, YextAddress } from "../types/yext";
+import type { HoursWeek, RichTextV2, YextAddress } from "../types/yext";
 import { formatAddress, getFirstRichTextText } from "../utils/locationData";
 
 interface LocationsProps {
   c_sectionTitle4?: string;
   c_sectionDescription4?: string;
   hours?: HoursWeek;
-  holidayHours?: HolidayHour[];
   c_mapIframe?: RichTextV2;
   address?: YextAddress;
 }
@@ -18,7 +17,6 @@ const Locations: React.FC<LocationsProps> = ({
   c_sectionTitle4,
   c_sectionDescription4,
   hours,
-  holidayHours,
   address,
   c_mapIframe,
 }) => {
@@ -38,7 +36,7 @@ const Locations: React.FC<LocationsProps> = ({
 
         {hours && (
           <div className="mb-6">
-            <Hours title="Lahtiolekuajad" hours={hours} holidayHours={holidayHours} />
+            <Hours title="Lahtiolekuajad" hours={hours} />
           </div>
         )}
 

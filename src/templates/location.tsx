@@ -19,7 +19,6 @@ import Locations from "../components/Locations";
 import PageLayout from "../components/PageLayout";
 import Schema from "../components/Schema";
 import Services from "../components/Services";
-import What from "../components/What";
 import { LOCATION_STREAM_FIELDS } from "../data/locationFields";
 import type { LocationDocument } from "../types/yext";
 import { buildLocationPageData } from "../utils/locationPage";
@@ -221,7 +220,6 @@ const Location: Template<TemplateRenderProps> = ({
       <PageLayout data={typedDocument} templateData={{ __meta, document }}>
         <Banner
           c_heroImage={pageData.banner.image}
-          c_primaryCta={pageData.banner.primaryCta}
           c_heroSlogan={pageData.banner.slogan}
           c_heroDescription={pageData.banner.description}
         />
@@ -233,7 +231,6 @@ const Location: Template<TemplateRenderProps> = ({
           imageAltFallback={pageData.about.title || "About image"}
         />
         <Services services={pageData.services.featuredItems} />
-        <What items={pageData.services.simpleItems ?? []} />
         <Carousel title="Gallery" photoGallery={pageData.media.photoGallery} />
         <Faqs c_faqTitle={pageData.faq.title} faqs={pageData.faq.items} />
         <Locations
@@ -241,7 +238,6 @@ const Location: Template<TemplateRenderProps> = ({
           c_sectionTitle4={pageData.locations.title}
           c_sectionDescription4={pageData.locations.description}
           hours={pageData.locations.hours}
-          holidayHours={pageData.locations.holidayHours}
           c_mapIframe={pageData.locations.mapIframe}
         />
         <ContactSection

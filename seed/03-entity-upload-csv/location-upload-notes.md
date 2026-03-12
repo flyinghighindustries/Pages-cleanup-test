@@ -32,16 +32,13 @@
 ## Excluded because JSON/API is better
 
 - `hours`
-- `holidayHours`
 - `emails`
 - `logo`
 - `photoGallery`
 - `yextDisplayCoordinate`
 - `c_heroImage`
 - `c_aboutPhoto`
-- `c_primaryCta`
 - `c_featuredServiceItems`
-- `c_simpleServicesproductsList`
 - `c_privacyPolicy`
 - `c_mapIframe`
 - `c_faqList`
@@ -53,5 +50,7 @@ These fields are structured, repeating, rich text, or media-heavy. Flattening th
 ## Entity ID and references
 
 - The example CSV uses one `Entity ID` value: `location-arodelia-demo`.
-- The current location template does not require separate FAQ or service entities, so there are no inter-entity references to maintain in this package.
+- The current location template now requires separate referenced entities for:
+  - `c_featuredServiceItems` -> `ce_service`
+  - `c_faqList` -> `faq`
 - If you seed multiple locales, keep the same entity ID and upload locale-specific profiles separately.

@@ -106,9 +106,6 @@
           "id": "c_heroDescription"
         },
         {
-          "id": "c_primaryCta"
-        },
-        {
           "id": "c_heroImage"
         },
         {
@@ -128,9 +125,6 @@
       "fields": [
         {
           "id": "c_featuredServiceItems"
-        },
-        {
-          "id": "c_simpleServicesproductsList"
         },
         {
           "id": "c_faqTitle"

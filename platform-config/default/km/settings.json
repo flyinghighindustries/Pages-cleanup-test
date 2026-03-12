@@ -56,6 +56,11 @@
       "disabled": false
     },
     {
+      "entityType": "ce_service",
+      "defaultFieldEligibilityGroup": "ce_service.default",
+      "disabled": false
+    },
+    {
       "entityType": "financialProfessional",
       "disabled": true
     }

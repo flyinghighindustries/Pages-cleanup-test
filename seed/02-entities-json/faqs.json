@@ -1,0 +1,31 @@
+{
+  "$id": "faq-vaikesed-tellimused",
+  "$schema": "https://schema.yext.com/config/km/entity/v1",
+  "entityType": "faq",
+  "primaryLocale": "et",
+  "labels": [
+    "pages-demo"
+  ],
+  "content": {
+    "name": "Väiksemad tellimused",
+    "question": "Kas võtate vastu väiksemaid tellimusi?",
+    "answerV2": {
+      "json": {
+        "root": {
+          "type": "root",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Jah. Töötame nii väikeseeria kui ka projektipõhiste üksiktellimustega, kui tehniline lähteinfo on olemas."
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

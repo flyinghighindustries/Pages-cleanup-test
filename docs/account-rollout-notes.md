@@ -13,6 +13,7 @@
 - `YEXT_PUBLIC_LOCATION_ENTITY_ID`
 - `YEXT_PUBLIC_LOCATION_LOCALE_CODE`
 - The location entity IDs used for seeding
+- The referenced `ce_service` and `faq` entity IDs
 - Brand copy, media URLs, contact data, and map embed markup
 - Domain values for `websiteUrl` and `landingPageUrl`
 - Any account-specific application or app-install prerequisites that control field eligibility rollout
@@ -42,4 +43,6 @@
 - Step 1: apply reusable platform-config resources.
 - Step 2: attach the fields to the correct location eligibility group for the account/application.
 - Step 3: optionally seed demo entities from `seed/02-entities-json/location-main.json` with account-specific substitutions.
+- Step 3a: seed `ce_service` entities.
+- Step 3b: seed `faq` entities.
 - Step 4: update Pages env vars or deployment inputs separately from Knowledge Graph content delivery.

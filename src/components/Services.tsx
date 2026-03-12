@@ -10,7 +10,11 @@ export interface ServiceProps {
 }
 
 const ServiceCard = ({ service, isOpen, onToggle }: { service: FeaturedServiceItem; isOpen: boolean; onToggle: () => void }) => {
-  const hasImage = Boolean(service.c_mainServicePhoto?.image?.url);
+  const heroImage =
+    service.primaryPhoto?.image?.url ||
+    service.c_mainServicePhoto?.image?.url ||
+    service.photoGallery?.[0]?.image?.url;
+  const hasImage = Boolean(heroImage);
 
   return (
     <article className="bg-white w-full rounded-lg shadow-md border border-slate-200 overflow-hidden" onClick={(event) => event.stopPropagation()}>
@@ -41,7 +45,7 @@ const ServiceCard = ({ service, isOpen, onToggle }: { service: FeaturedServiceIt
             <div className="w-full md:w-[200px] md:shrink-0 md:self-start lg:w-[220px]">
               <div className="w-full aspect-[4/3] bg-slate-100 rounded-md overflow-hidden border border-slate-200">
                 <img
-                  src={service.c_mainServicePhoto?.image?.url}
+                  src={heroImage}
                   alt={service.name}
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -90,7 +94,13 @@ const ServiceCard = ({ service, isOpen, onToggle }: { service: FeaturedServiceIt
               </div>
             )}
 
-            {typeof service.c_serviceDetailedDescription !== "string" && service.c_serviceDetailedDescription?.json && (
+            {service.richTextDescriptionV2?.json && (
+              <ServiceRichText json={service.richTextDescriptionV2.json} />
+            )}
+
+            {!service.richTextDescriptionV2?.json &&
+              typeof service.c_serviceDetailedDescription !== "string" &&
+              service.c_serviceDetailedDescription?.json && (
               <ServiceRichText json={service.c_serviceDetailedDescription.json} />
             )}
 
@@ -136,7 +146,7 @@ const ServicesList: React.FC<ServiceProps> = ({ services }) => {
   }, [openIndex]);
 
   if (!services || services.length === 0) {
-    return <div className="text-dgreen text-center">No services available</div>;
+    return null;
   }
 
   return (

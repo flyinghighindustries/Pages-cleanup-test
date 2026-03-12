@@ -8,7 +8,6 @@ export interface LocationPageData {
   };
   banner: {
     image: LocationDocument["c_heroImage"];
-    primaryCta: LocationDocument["c_primaryCta"];
     slogan?: string;
     description?: string;
   };
@@ -30,7 +29,6 @@ export interface LocationPageData {
     title?: string;
     description?: string;
     hours: LocationDocument["hours"];
-    holidayHours: LocationDocument["holidayHours"];
     mapIframe: LocationDocument["c_mapIframe"];
   };
   media: {
@@ -38,7 +36,6 @@ export interface LocationPageData {
   };
   services: {
     featuredItems: LocationDocument["c_featuredServiceItems"];
-    simpleItems: LocationDocument["c_simpleServicesproductsList"];
   };
 }
 
@@ -51,7 +48,6 @@ export function buildLocationPageData(document: LocationDocument): LocationPageD
     },
     banner: {
       image: document.c_heroImage,
-      primaryCta: document.c_primaryCta,
       slogan: document.c_heroSlogan,
       description: document.c_heroDescription,
     },
@@ -73,7 +69,6 @@ export function buildLocationPageData(document: LocationDocument): LocationPageD
       title: document.c_sectionTitle4,
       description: document.c_sectionDescription4,
       hours: document.hours,
-      holidayHours: document.holidayHours,
       mapIframe: document.c_mapIframe,
     },
     media: {
@@ -81,7 +76,6 @@ export function buildLocationPageData(document: LocationDocument): LocationPageD
     },
     services: {
       featuredItems: document.c_featuredServiceItems,
-      simpleItems: document.c_simpleServicesproductsList,
     },
   };
 }

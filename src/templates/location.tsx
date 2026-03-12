@@ -20,7 +20,7 @@ import PageLayout from "../components/PageLayout";
 import Schema from "../components/Schema";
 import Services from "../components/Services";
 import What from "../components/What";
-import { LOCATION_STREAM_FIELDS } from "./locationFields";
+import { LOCATION_STREAM_FIELDS } from "../data/locationFields";
 import type { LocationDocument } from "../types/yext";
 import { buildLocationPageData } from "../utils/locationPage";
 import { getLocaleTag, getPageUrl, getSeoDescription } from "../utils/seo";

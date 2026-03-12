@@ -27,7 +27,7 @@ import { getLocaleTag, getPageUrl, getSeoDescription } from "../utils/seo";
 
 export const config: TemplateConfig = {
   stream: {
-    $id: "HOMUKA",
+    $id: "Location",
     filter: {
       entityIds: [YEXT_PUBLIC_LOCATION_ENTITY_ID],
     },

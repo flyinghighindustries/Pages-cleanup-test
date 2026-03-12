@@ -1,0 +1,11 @@
+{
+  "$id": "c_privacyPolicy",
+  "$schema": "https://schema.yext.com/config/km/field/v1",
+  "displayName": "Privacy Policy",
+  "group": "NONE",
+  "localization": "OVERRIDABLE",
+  "type": {
+    "richTextV2Type": {}
+  },
+  "typeId": "richTextV2"
+}

@@ -1,0 +1,11 @@
+{
+  "$id": "c_mapIframe",
+  "$schema": "https://schema.yext.com/config/km/field/v1",
+  "displayName": "Map Embed Markup",
+  "group": "NONE",
+  "localization": "OVERRIDABLE",
+  "type": {
+    "richTextV2Type": {}
+  },
+  "typeId": "richTextV2"
+}

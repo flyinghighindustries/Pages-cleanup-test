@@ -1,0 +1,14 @@
+{
+  "$id": "c_description2",
+  "$schema": "https://schema.yext.com/config/km/field/v1",
+  "displayName": "About Description 2",
+  "group": "NONE",
+  "localization": "OVERRIDABLE",
+  "type": {
+    "stringType": {
+      "maxLength": 4000,
+      "stereotype": "MULTILINE"
+    }
+  },
+  "typeId": "string"
+}

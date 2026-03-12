@@ -1,0 +1,14 @@
+{
+  "$id": "c_heroDescription",
+  "$schema": "https://schema.yext.com/config/km/field/v1",
+  "displayName": "Hero Description",
+  "group": "NONE",
+  "localization": "OVERRIDABLE",
+  "type": {
+    "stringType": {
+      "maxLength": 2000,
+      "stereotype": "MULTILINE"
+    }
+  },
+  "typeId": "string"
+}

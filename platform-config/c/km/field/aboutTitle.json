@@ -1,0 +1,14 @@
+{
+  "$id": "c_aboutTitle",
+  "$schema": "https://schema.yext.com/config/km/field/v1",
+  "displayName": "About Section Title",
+  "group": "NONE",
+  "localization": "OVERRIDABLE",
+  "type": {
+    "stringType": {
+      "maxLength": 120,
+      "stereotype": "SIMPLE"
+    }
+  },
+  "typeId": "string"
+}

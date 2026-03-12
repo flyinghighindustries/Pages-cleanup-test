@@ -1,0 +1,14 @@
+{
+  "$id": "c_faqTitle",
+  "$schema": "https://schema.yext.com/config/km/field/v1",
+  "displayName": "FAQ Section Title",
+  "group": "NONE",
+  "localization": "OVERRIDABLE",
+  "type": {
+    "stringType": {
+      "maxLength": 160,
+      "stereotype": "SIMPLE"
+    }
+  },
+  "typeId": "string"
+}

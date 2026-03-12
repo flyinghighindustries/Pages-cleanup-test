@@ -1,0 +1,45 @@
+{
+  "$id": "pagesPrice",
+  "$schema": "https://schema.yext.com/config/km/field-type/v1",
+  "displayName": "Pages Price",
+  "description": "Simple price structure for embedded service items.",
+  "type": {
+    "structType": {
+      "property": [
+        {
+          "displayName": "Value",
+          "isRequired": false,
+          "name": "value",
+          "type": {
+            "decimalType": {}
+          },
+          "typeId": "decimal"
+        },
+        {
+          "displayName": "Currency",
+          "isRequired": false,
+          "name": "currency",
+          "type": {
+            "stringType": {
+              "maxLength": 3,
+              "stereotype": "SIMPLE"
+            }
+          },
+          "typeId": "string"
+        },
+        {
+          "displayName": "Currency Code",
+          "isRequired": false,
+          "name": "currencyCode",
+          "type": {
+            "stringType": {
+              "maxLength": 3,
+              "stereotype": "SIMPLE"
+            }
+          },
+          "typeId": "string"
+        }
+      ]
+    }
+  }
+}

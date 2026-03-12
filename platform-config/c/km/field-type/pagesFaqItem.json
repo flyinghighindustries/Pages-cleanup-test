@@ -1,0 +1,61 @@
+{
+  "$id": "pagesFaqItem",
+  "$schema": "https://schema.yext.com/config/km/field-type/v1",
+  "displayName": "Pages FAQ Item",
+  "description": "Embedded FAQ record used by the location template.",
+  "type": {
+    "structType": {
+      "property": [
+        {
+          "displayName": "Question",
+          "name": "name",
+          "isRequired": true,
+          "type": {
+            "stringType": {
+              "maxLength": 200,
+              "stereotype": "SIMPLE"
+            }
+          },
+          "typeId": "string"
+        },
+        {
+          "displayName": "Short Answer",
+          "isRequired": false,
+          "name": "c_faqContent",
+          "type": {
+            "stringType": {
+              "maxLength": 4000,
+              "stereotype": "MULTILINE"
+            }
+          },
+          "typeId": "string"
+        },
+        {
+          "displayName": "Rich Description",
+          "isRequired": false,
+          "name": "c_descriptionList",
+          "type": {
+            "richTextV2Type": {}
+          },
+          "typeId": "richTextV2"
+        },
+        {
+          "displayName": "PDF File",
+          "isRequired": false,
+          "name": "c_pDFFile",
+          "type": {
+            "fileType": {
+              "supportedMimeType": [
+                {
+                  "type": "APPLICATION",
+                  "subtype": "pdf"
+                }
+              ]
+            }
+          },
+          "typeId": "file"
+        }
+      ]
+    }
+  }
+}

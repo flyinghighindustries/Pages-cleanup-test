@@ -1,0 +1,14 @@
+{
+  "$id": "c_sectionDescription4",
+  "$schema": "https://schema.yext.com/config/km/field/v1",
+  "displayName": "Contact Section Description",
+  "group": "NONE",
+  "localization": "OVERRIDABLE",
+  "type": {
+    "stringType": {
+      "maxLength": 3000,
+      "stereotype": "MULTILINE"
+    }
+  },
+  "typeId": "string"
+}

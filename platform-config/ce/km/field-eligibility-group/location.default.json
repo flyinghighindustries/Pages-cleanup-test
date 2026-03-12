@@ -1,0 +1,27 @@
+{
+    "$id": "location.default",
+  "$schema": "https://schema.yext.com/config/km/field-eligibility-group/v1",
+  "name": "Location-default",
+  "entityType": "location",
+  "fields": [
+    "c_backgroundColor",
+    "c_sectionTitle4",
+    "c_sectionDescription4",
+    "c_registrationCode",
+    "c_vatNumber",
+    "c_heroImage",
+    "c_description2",
+    "c_aboutTitle",
+    "c_aboutPhoto",
+    "c_featuredServiceItems",
+    "c_simpleServicesproductsList",
+    "c_primaryCta",
+    "c_heroSlogan",
+    "c_heroDescription",
+    "c_privacyPolicy",
+    "c_mapIframe",
+    "c_faqTitle",
+    "c_faqList"
+  ],
+  "required": []
+}

@@ -1,0 +1,14 @@
+{
+  "$id": "c_heroSlogan",
+  "$schema": "https://schema.yext.com/config/km/field/v1",
+  "displayName": "Hero Slogan",
+  "group": "NONE",
+  "localization": "OVERRIDABLE",
+  "type": {
+    "stringType": {
+      "maxLength": 180,
+      "stereotype": "SIMPLE"
+    }
+  },
+  "typeId": "string"
+}

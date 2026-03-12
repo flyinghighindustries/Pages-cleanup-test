@@ -1,0 +1,15 @@
+{
+  "$id": "c_featuredServiceItems",
+  "$schema": "https://schema.yext.com/config/km/field/v1",
+  "displayName": "Featured Service Items",
+  "group": "NONE",
+  "localization": "OVERRIDABLE",
+  "type": {
+    "listType": {
+      "maxLength": 12,
+      "minLength": 0,
+      "typeId": "pagesFeaturedServiceItem"
+    }
+  },
+  "typeId": "list"
+}

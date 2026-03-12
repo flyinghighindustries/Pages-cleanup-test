@@ -1,0 +1,15 @@
+{
+  "$id": "c_faqList",
+  "$schema": "https://schema.yext.com/config/km/field/v1",
+  "displayName": "FAQ Items",
+  "group": "NONE",
+  "localization": "OVERRIDABLE",
+  "type": {
+    "listType": {
+      "maxLength": 20,
+      "minLength": 0,
+      "typeId": "pagesFaqItem"
+    }
+  },
+  "typeId": "list"
+}

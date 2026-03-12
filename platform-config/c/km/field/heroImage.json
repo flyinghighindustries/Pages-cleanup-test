@@ -1,0 +1,14 @@
+{
+  "$id": "c_heroImage",
+  "$schema": "https://schema.yext.com/config/km/field/v1",
+  "displayName": "Hero Image",
+  "group": "NONE",
+  "localization": "OVERRIDABLE",
+  "type": {
+    "imageType": {
+      "isSimpleImage": false,
+      "noAllowedAspectRatios": true
+    }
+  },
+  "typeId": "image"
+}

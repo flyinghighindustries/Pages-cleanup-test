@@ -1,0 +1,35 @@
+field_api_name,label,field_kind,data_type,cardinality,localized,required_by_template,used_by,preferred_upload,eligibility_notes
+id,Document ID,standard,string,single,no,optional,location.tsx document typing,JSON/API,built-in location field
+name,Location Name,standard,string,single,yes,required,"Banner; Schema; getHeadConfig",CSV or JSON/API,built-in location field
+address,Address,standard,address,single,yes,optional,"Locations; ContactSection; Schema",CSV or JSON/API,built-in location field
+mainPhone,Main Phone,standard,phone,single,yes,optional,"ContactSection; Schema",CSV or JSON/API,built-in location field
+facebookPageUrl,Facebook Page URL,standard,url,single,yes,optional,"ContactSection; Schema",CSV or JSON/API,built-in location field
+instagramHandle,Instagram Handle,standard,string,single,yes,optional,"ContactSection; Schema",CSV or JSON/API,built-in location field
+description,Description,standard,string,single,yes,optional,"ContentSplitSection; SEO helpers",CSV or JSON/API,built-in location field
+websiteUrl,Website URL,standard,url,single,yes,optional,getHeadConfig,CSV or JSON/API,built-in location field
+landingPageUrl,Landing Page URL,standard,url,single,yes,optional,"getHeadConfig; Schema",CSV or JSON/API,built-in location field
+hours,Hours,standard,hours,single,yes,optional,"Locations; Schema",JSON/API preferred,built-in location field
+holidayHours,Holiday Hours,standard,hours list,multi,yes,optional,Locations,JSON/API preferred,built-in location field
+slug,Slug,standard,string,single,yes,optional,getPath,CSV or JSON/API,built-in location field
+logo,Logo,standard,image,single,yes,optional,"Navigation; Schema",JSON/API preferred,built-in location field
+photoGallery,Photo Gallery,standard,image list,multi,yes,optional,"Carousel; Schema; OG image fallback",JSON/API preferred,built-in location field
+emails,Emails,standard,string list,multi,yes,optional,"ContactSection; Schema",JSON/API preferred,built-in location field
+yextDisplayCoordinate,Display Coordinate,standard,coordinate,single,yes,optional,Schema,derived,built-in geocode-derived location field
+c_backgroundColor,Background Color,custom,option,single,no,optional,PageLayout,CSV or JSON/API,custom field on location.default
+c_sectionTitle4,Contact Section Title,custom,string,single,yes,optional,Locations,CSV or JSON/API,custom field on location.default
+c_sectionDescription4,Contact Section Description,custom,multiline string,single,yes,optional,Locations,CSV or JSON/API,custom field on location.default
+c_registrationCode,Registration Code,custom,string,single,no,optional,"ContactSection; Schema",CSV or JSON/API,custom field on location.default
+c_vatNumber,VAT Number,custom,string,single,no,optional,"ContactSection; Schema",CSV or JSON/API,custom field on location.default
+c_heroImage,Hero Image,custom,complex image,single,yes,optional,"Banner; getHeadConfig",JSON/API preferred,custom field on location.default
+c_description2,About Description 2,custom,multiline string,single,yes,optional,ContentSplitSection,CSV or JSON/API,custom field on location.default
+c_aboutTitle,About Section Title,custom,string,single,yes,optional,ContentSplitSection,CSV or JSON/API,custom field on location.default
+c_aboutPhoto,About Section Image,custom,complex image,single,yes,optional,ContentSplitSection,JSON/API preferred,custom field on location.default
+c_featuredServiceItems,Featured Service Items,custom,list of struct,multi,yes,optional,"Services; Schema",JSON/API only,custom list field on location.default
+c_simpleServicesproductsList,Service Accordion Items,custom,list of struct,multi,yes,optional,What,JSON/API only,custom list field on location.default
+c_primaryCta,Primary CTA,custom,struct,single,yes,optional,Banner,JSON/API only,custom struct field on location.default
+c_heroSlogan,Hero Slogan,custom,string,single,yes,optional,Banner,CSV or JSON/API,custom field on location.default
+c_heroDescription,Hero Description,custom,multiline string,single,yes,optional,"Banner; SEO fallback",CSV or JSON/API,custom field on location.default
+c_privacyPolicy,Privacy Policy,custom,richTextV2,single,yes,optional,Footer,JSON/API only,custom field on location.default
+c_mapIframe,Map Embed Markup,custom,richTextV2,single,yes,optional,Locations,JSON/API only,custom field on location.default
+c_faqTitle,FAQ Section Title,custom,string,single,yes,optional,Faqs,CSV or JSON/API,custom field on location.default
+c_faqList,FAQ Items,custom,list of struct,multi,yes,optional,"Faqs; Schema",JSON/API only,custom list field on location.default

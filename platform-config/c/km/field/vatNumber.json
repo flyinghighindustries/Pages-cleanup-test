@@ -1,0 +1,14 @@
+{
+  "$id": "c_vatNumber",
+  "$schema": "https://schema.yext.com/config/km/field/v1",
+  "displayName": "VAT Number",
+  "group": "NONE",
+  "localization": "PRIMARY_ONLY",
+  "type": {
+    "stringType": {
+      "maxLength": 64,
+      "stereotype": "SIMPLE"
+    }
+  },
+  "typeId": "string"
+}
